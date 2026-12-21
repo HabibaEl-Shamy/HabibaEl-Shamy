@@ -2,23 +2,17 @@
 
 <h2>
 
-  <img src="https://media1.tenor.com/m/DfCEwn-wNy4AAAAd/assalamu-alaikum-wave.gif" width="45" alt="Hijabi girl waving"/>
-
-  Assalamu Alaikum! I'm Habiba El-Shamy 🌷
+  Assalamu Alaikum! 👋 I'm Habiba El-Shamy 🌷
 
 </h2>
 
-<img align="right" width="180"
-
-src="https://media1.tenor.com/m/DfCEwn-wNy4AAAAd/assalamu-alaikum-wave.gif"
-
-alt="Animated hijabi girl waving"/>
+<img align="right" width="180" src="https://media1.tenor.com/m/9opy-SqNgSwAAAAd/sky-clouds.gif" alt="Animated pastel sky with clouds"/>
 
 <p>
 
   <em>Computer & Systems Engineering Student 🎓</em>
 
-  <br>
+  <br><br>
 
   Exploring Electronics, Programming, IoT &
 
@@ -44,7 +38,7 @@ alt="Animated hijabi girl waving"/>
 
 - 🛠️ Interested in Hardware–Software Integration.
 
-- 🔭 Learning through practical projects.
+- 🔭 Learning through practical projects and experimentation.
 
 ### 🧰 Languages & Tools
 
@@ -76,7 +70,7 @@ alt="Animated hijabi girl waving"/>
 
 <p align="center">
 
-  🌷 <i>Dream • Learn • Build • Grow</i> 🌷
+  ☁️ <i>Dream • Learn • Build • Grow</i> ☁️
 
   <br><br>
 
