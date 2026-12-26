@@ -1,9 +1,5 @@
 
 
-<h2>
-
-  Assalamu Alaikum! 👋 I'm Habiba El-Shamy 🌷
-
 </h2>
 
 <img align="right" width="180" src="https://media1.tenor.com/m/9opy-SqNgSwAAAAd/sky-clouds.gif" alt="Animated pastel sky with clouds"/>
@@ -24,21 +20,7 @@
 
 </p>
 
----
 
-### 💻 About Me
-
-- 🎓 Computer & Systems Engineering student.
-
-- 🌱 Currently learning C and Python.
-
-- ⚡ Interested in Electronics, Embedded Systems and IoT.
-
-- 🤖 Curious about AI, Robotics and Intelligent Systems.
-
-- 🛠️ Interested in Hardware–Software Integration.
-
-- 🔭 Learning through practical projects and experimentation.
 
 ### 🧰 Languages & Tools
 
@@ -56,24 +38,9 @@
 
 </p>
 
-### 📊 GitHub Statistics
-
-<p align="center">
-
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=HabibaEl-Shamy&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HabibaEl-Shamy&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
 
 <p align="center">
 
   ☁️ <i>Dream • Learn • Build • Grow</i> ☁️
-
-  <br><br>
-
-  Thanks for visiting my profile! 💜
 
 </p>
